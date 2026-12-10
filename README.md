@@ -1,2 +1,2 @@
-# Tuyensinh10
-Lập danh sách học sinh thi vào 10 theo  phòng, chia lớp
+# Radethidinhky
+cập nhật ma trận, ra đề thi định kỳ, ôn thi
