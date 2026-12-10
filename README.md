@@ -1,2 +1,2 @@
-# Radethidinhky
-cập nhật ma trận, ra đề thi định kỳ, ôn thi
+# Tuyensinh10
+cập nhật danh sách học sinh, chia phòng, xếp lớp
